@@ -142,3 +142,16 @@ form.stack label { font-size: 0.8rem; font-weight: 600; }
 input, textarea, select { font: inherit; width: 100%; padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--ink); }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Class overviews on the home page */
+[id] { scroll-margin-top: 90px; }
+.class-card { grid-template-rows: auto auto auto 1fr auto auto auto; }
+.facts { margin: 0; border-top: 1px solid var(--line); }
+.facts div { display: grid; grid-template-columns: 64px 1fr; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 0.9rem; }
+.facts dt { color: var(--muted); }
+.facts dd { margin: 0; font-weight: 500; }
+
+/* Dark mode: dark text on the pale pink buttons so they are easy to read */
+@media (prefers-color-scheme: dark) {
+  .nav .btn, .card .btn { color: #3a2a2f; }
+}
